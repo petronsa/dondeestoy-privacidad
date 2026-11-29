@@ -1,0 +1,23 @@
+/* Estilo C · Titanio y esmeralda, sobrio para leer. */
+:root {
+  --fondo: #e5e2dc; --ficha: #fbfaf7; --texto: #29261f; --suave: #6d685e; --acento: #13a06e;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fondo: #1b1a17; --ficha: #2b2925; --texto: #f4f1ea; --suave: #aaa499; --acento: #2cc48a; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font: 17px/1.6 Roboto, "Segoe UI", system-ui, sans-serif;
+}
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+header { padding: 8px 4px 16px; }
+h1 { margin: 0; font-size: 1.9rem; }
+.sub { margin: 4px 0 0; color: var(--suave); }
+section {
+  background: var(--ficha); border-radius: 22px; padding: 18px 22px; margin: 14px 0;
+  box-shadow: 0 10px 24px rgba(43, 36, 24, .18), inset 0 1px 0 rgba(255, 255, 255, .6);
+}
+h2 { margin: 0 0 8px; font-size: 1.2rem; color: var(--acento); }
+a { color: var(--acento); }
+li { margin: 4px 0; }
